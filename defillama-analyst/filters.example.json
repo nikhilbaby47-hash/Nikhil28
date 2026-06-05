@@ -1,0 +1,17 @@
+{
+  "min_tvl": 5000000,
+  "max_tvl": 200000000,
+  "min_tvl_7d": 0.0,
+  "min_tvl_30d": 0.0,
+  "min_fees_7d": -15.0,
+  "min_fees_tvl": 0.0,
+  "require_revenue": true,
+  "require_fees": true,
+  "chains": [],
+  "categories": [],
+  "exclude_categories": ["CEX", "Chain", "Bridge", "Stablecoins", "Staking Pool"],
+  "max_spike_share": 0.70,
+  "max_tvl_volatility": 0.20,
+  "max_results": 7,
+  "candidate_cap": 60
+}
